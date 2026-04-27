@@ -1,0 +1,16 @@
+.t{
+    background-color:#5BC68F;
+}
+.yellow{
+    background-color: #E6C24A;
+}
+.blue{
+    background-color: #4A90E2;
+}
+.gray{
+    background-color: #9B9B9B;
+}
+tr td{
+    font-size: 10px;
+    font-weight: bold;
+}
